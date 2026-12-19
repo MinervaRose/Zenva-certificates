@@ -1,8 +1,36 @@
-# Zenva Academy — Certificates
+# Zenva Academy — First Sparks ✨
 
-This repository documents my coursework and certificates earned through Zenva Academy, covering data science, computer vision, educational technology, immersive technologies, game development, mobile development and digital art.
+<p align="center">
+  <img src="assets/zenva-first-sparks.png" alt="AI-adapted portrait of Sabrina Palis amid luminous pink, orange and violet crystalline layers, connected data points, augmented reality and early programming worlds." width="100%">
+</p>
 
-The index brings together archival PDF certificates and direct links to Zenva's online credential pages.
+<p align="center">
+  <em>An archaeological layer of my technical journey</em>
+</p>
+
+<p align="center">
+  <img src="assets/mini-degrees.svg" width="178" alt="7 mini-degrees">
+  <img src="assets/certificate-titles.svg" width="225" alt="76 distinct certificate titles">
+  <img src="assets/online-credentials.svg" width="237" alt="81 online credentials">
+</p>
+
+<p align="center">
+  <a href="https://minervarose.github.io/knowledge-constellation/">Explore my Knowledge Constellation</a>
+  &nbsp;·&nbsp;
+  <a href="https://minervarose.github.io/">Visit my portfolio</a>
+</p>
+
+## A little technical archaeology
+
+After completing my Android Developer Scholarship at Udacity, I discovered Zenva Academy and dove into its catalogue with rather characteristic enthusiasm. From computer vision and data science to augmented reality, virtual worlds, educational applications and game development, there was an entire universe of possibilities to explore — and I was quite determined to explore it!
+
+I was also among the first backers of the crowdfunding campaign for Zenva's Data Science Mini-Degree, which offered the lovely opportunity not only to learn, but also to help bring a new educational initiative to life.
+
+Revisiting these certificates today feels a little like excavating the archaeological layers of my technical development. But who says archaeological layers have to be dark and dusty? This particular one holds some of my very first sparkles in tech! What were once individual adventures have become interconnected threads in a much larger constellation of interests, skills and ideas.
+
+*The dots were already there.* ✨
+
+This repository brings together archival PDF certificates and direct links to Zenva's online credential pages, preserving a record of this chapter of my learning journey.
 
 ## Contents
 
@@ -158,7 +186,12 @@ Individual courses and additional programmes are grouped by subject for ease of 
 
 ## Archive Note
 
-The PDF certificates were collected and archived in 2020 as part of my professional development records. The repository also contains individual course certificates that provide additional detail on the coursework covered.
+The original PDF archive dates back to 2020 and was created as part of my professional development records. Additional PDF copies and online credentials have since been added to complement the archive. The repository also contains individual course certificates that provide additional detail on the coursework covered.
 
 Years appearing in square brackets are retained from Zenva's course titles and do not necessarily indicate completion dates. Online credentials are linked directly to their original certificate pages.
 
+---
+
+**Further along the constellation** ✦ [Knowledge Constellation](https://minervarose.github.io/knowledge-constellation/) · [Portfolio](https://minervarose.github.io/)
+
+<sub>Illustration: AI-adapted portrait inspired by my portfolio artwork; it is a conceptual illustration rather than a historical photograph.</sub>
