@@ -184,6 +184,10 @@ Individual courses and additional programmes are grouped by subject for ease of 
 | --- | --- |
 | The Complete Excel Productivity Bundle | [View credential](https://academy.zenva.com/certificate/8ed37ce0/) |
 
+## A Companion Archaeological Layer ✨
+
+[**The First Blueprints**](https://github.com/MinervaRose/first-blueprints) documents another chapter of my early technical journey, bringing together my Udacity Nanodegrees, scholarship experiences, software engineering projects and independent AI experiments.
+
 ## Archive Note
 
 The original PDF archive dates back to 2020 and was created as part of my professional development records. Additional PDF copies and online credentials have since been added to complement the archive. The repository also contains individual course certificates that provide additional detail on the coursework covered.
