@@ -23,7 +23,7 @@ The index brings together archival PDF certificates and direct links to Zenva's 
 
 | Programme | Archived PDF | Online credential(s) |
 | --- | --- | --- |
-| Data Science Mini-Degree [2019] | — | [View credential](https://academy.zenva.com/certificate/55000fa0/) |
+| Data Science Mini-Degree [2019] | [View PDF](Data%20Science%20Mini-Degree%20[2019]%20_%20Zenva%20Academy%20Certificate.pdf) | [View credential](https://academy.zenva.com/certificate/55000fa0/) |
 | Python Computer Vision Mini-Degree | [View PDF](certificate-Python%20Computer%20Vision%20Mini-Degree.pdf) | [Credential 1](https://academy.zenva.com/certificate/4ac8d81a/) · [Credential 2](https://academy.zenva.com/certificate/012296ca/) |
 | Virtual Reality Mini-Degree – Unity Edition | — | [View credential](https://academy.zenva.com/certificate/9e594932/) |
 | Augmented Reality Mini-Degree – Unity Edition | [View PDF](certificate-Augmented%20Reality%20Mini-Degree.pdf) | [Credential 1](https://academy.zenva.com/certificate/9a3a75a7/) · [Credential 2](https://academy.zenva.com/certificate/1d088e9c/) |
